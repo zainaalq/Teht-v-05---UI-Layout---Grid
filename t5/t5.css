@@ -1,0 +1,455 @@
+
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+*:focus{
+  outline-color: red;
+}
+
+body:has(dialog[open]){
+  overflow-y: hidden;
+}
+
+:root {
+  --xanthous: rgb(185, 99, 0);
+  --eerie-black: rgba(24, 31, 37, 1);
+  --gold-metallic: rgba(229, 184, 75, 1);
+  --engineering-orange: rgba(208, 3, 7, 1);
+  --kelly-green: rgba(102, 181, 40, 1);
+  --lightfont: rgb(202, 202, 202);
+}
+
+body{
+  font-size: 1em;
+  font-family:Arial, Helvetica, sans-serif; 
+  line-height: 1.6;
+  margin:0;
+}
+
+nav, header, main{
+  max-width: 900px;
+  margin: auto;
+}
+a {
+    text-decoration: none;
+}
+
+.header-links {
+    max-width: 270px;
+}
+
+.black_cl {
+    color: var(--eerie-black);
+}
+
+.main_cl {
+    color: rgb(185, 99, 0);
+}
+.bolder {
+    font-weight:bolder;
+}
+
+.fl {
+    float: left;
+}
+
+
+/* NAVIGATION */
+
+
+nav {
+    position: sticky;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    top: 0;
+    background-color: rgb(30,39,46);
+    color: #fff;
+    z-index: 1;
+    padding: 0.5rem 4rem;
+    font-weight: 100;
+    font-size: 1.2em;
+    background-color: rgb(30, 39, 46);
+    box-shadow: 0 8px 16px -6px black;
+    height: 100px;
+   
+}
+
+#logo {
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: rgb(128, 84, 8);
+  margin-right: 10px;
+}
+
+nav ul{
+  list-style-type: none;
+  padding-top: 30px;
+}
+nav ul li {
+  float:left; 
+
+
+}
+
+nav ul li:first-child a {
+ 
+
+  background-image: linear-gradient(45deg, var(--xanthous), var(--gold-metallic)) ;
+  background-size: 100%;
+  background-repeat: repeat;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; 
+  -moz-background-clip: text;
+  -moz-text-fill-color: transparent;
+  -moz-text-fill-color: transparent;
+  font-size: large;
+  font-family: 'Roboto Slab', serif;
+  font-weight: 500;
+  max-width: 100px;
+}
+
+nav ul  a{
+ color: #fefefe;
+ padding: 0.6rem;
+ margin: 0 0.25em;
+ font-size: smaller;
+  transition: color 0.5s;
+}
+
+nav ul li a:hover{
+  background-color: rgba(141, 109, 4, 0.1);
+  border-radius: 30px;
+
+}
+
+.nav-right{
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap:10px;
+}
+
+.search-box{
+ position: relative;
+ display: flex;
+ align-items: center;
+
+}
+
+.search-box input{
+  padding: 8px 12px 8px 35px; 
+  border: 3px solid #d4a019;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+  color: #090c0a;
+ 
+}
+.search-box input::placeholder { /*etsi nimellä väri*/
+  color:#a91b0e
+}
+.search-box i{ /* search icon varten*/
+  position: absolute;
+  left: 12px;
+  color:#d4a019;
+  font-size: 17px;
+
+}
+
+.nav-right i.fa-right-to-bracket {
+  border: 2px solid #d4a019;  
+  border-radius: 40%;         
+  padding: 10px;               
+  color: #d4a019;             
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;                
+  height: 28px;              
+}
+nav span {
+    width: 22vw;
+
+}
+
+.parent i.fa-light fa-location-dot{
+  color:#090c0a;
+}
+
+
+
+
+
+
+
+.selected {
+    border-bottom: 1px solid rgba(229, 184, 75, 1);
+    color: rgba(229, 184, 75, 1);
+  }
+
+
+#pizza-taustakuva{
+    height: 30vh;
+    width: 100%;
+    background-color: rgb(66, 105, 4);
+    background-image: url(kuvat/pizza-taustakuva.png);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    margin-bottom: 50px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  
+}
+
+
+  /* VÄRI*/
+  .lisää_meistä {
+    color: rgb(185, 99, 0);
+}
+
+.black_cl{
+  margin-bottom: 10px;
+}
+
+
+
+/*ABOUT OSUUS*/
+
+.etusivu{
+  color:rgba(229, 184, 75, 1);
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 184, 75, 1);;
+}
+.about {
+ 
+    min-height: 400px;
+    background-color: #f0f0f0;
+    background-image: url(kuvat/pizza-repeat\ \(1\).jpeg) ;
+    background-size: 80;
+    background-size: -100px auto; 
+    background-position: right;
+    padding: 80px 50px;
+     background-color: rgba(255, 255, 255, 0.5); 
+    background-blend-mode: lighten;
+    
+    margin:50px -100px;
+    color: rgb(108, 108, 108);
+    position: relative;
+    
+}
+
+
+
+.pizzapala{
+  position: absolute;
+  top: -90px;
+  right: 0;
+  transform: rotate(10deg);
+  filter: blur(1px);
+  max-width: 250px;
+
+}
+.about p{
+  margin-bottom: 15px;
+}
+.myllypuro-terassi-kuva{
+  margin-right: 50px;
+    margin-bottom: 30px;
+    max-width: 330px;
+    border-radius: 20px;
+    flex-shrink:0;
+
+
+}
+
+.p{
+  color: black;
+}
+
+
+/*DIALOGI alku*/
+dialog{
+  border: none;
+  border-radius: 4px;
+  background-color: white;
+  padding: 45px;
+  margin: auto ;
+  position: relative;
+  z-index: 10px ;
+
+}
+dialog button{
+  margin-top: 50px ; /*suljee nappi */
+  padding:  4px;
+  text-align: center;
+  border-radius: 8px;
+
+
+
+}
+
+dialog::backdrop {
+    backdrop-filter: blur(5px);/* kun avaa ton dialogia niin taustaalla oleva sivu blurataan*/
+}
+
+/*DIALOGI lopuu*/
+
+/*media säänöt*/
+@media screen and (max-width: 800px){
+  .pizzapala{
+    max-width: 150px;
+    top: -105px;
+    right: 50px;
+  }
+  .myllypuro-terassi-kuva{
+    float:none;
+    max-width: 100%;
+  }
+}
+
+
+.about p {
+  margin-bottom: 15px;
+}
+
+/* grid asiat alku */
+.parent{
+  background-color: #f2f2f2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  
+
+  gap:2rem;
+  padding: 2rem;
+  box-sizing: border-box;
+  border-radius: 20px;
+  align-items: start; /*ton avulla ei kaikki kortti veny ainostaan haluutu oleva kortti*/
+
+
+}
+.item1 , .item2 , .item3 , .item4{
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap:1.5rem;
+  background-color: #fff ;
+  padding: 1.5rem;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  
+
+ 
+}
+.item1 img, .item2 img, .item3 img, .item4 img {
+  width: 120px;       
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+
+}
+
+
+
+.card-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.5rem
+}
+.card-header h2{
+  font-size: 1.2rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 600;
+  color: #9a6606;
+  margin:0;
+}
+.distance {
+  font-size: 0.95rem;
+  color: #9e8c32;
+  font-weight: bold;
+  display: grid;
+  grid-auto-flow: grid;
+  gap: 10px;
+}
+.parent ul li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color:#191d1a
+}
+
+.item-content{
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap:1rem; 
+}
+.item-content ul{
+  max-height:5px;   
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.item-content.expanded ul {
+  max-height: 1000px;
+}
+
+
+
+.item-content button {
+  justify-self: start; /* nappi pysyy vasemmalla */
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: #d4a019;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.item-content button:hover {
+  background: #b17d0f;
+}
+
+
+
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(208, 3, 7, 1);;
+    filter: brightness(40%);
+    height: 100px;
+    margin-top: 50px;
+    color: #fefefe;
+}
+
+
+
+@media screen and (max-width: 600px){
+    
+    nav {
+        height: 250px;
+    }
+    nav ul li {
+        float: none;
+        height: 50px;
+    }
+
+    .parent {
+    grid-template-columns: 1fr; /* kortit menee allekkain pienellä ruudulla */
+  }
+
+
+    .item1, .item2, .item3, .item4{
+      grid-template-columns:  1fr;
+    }
+}

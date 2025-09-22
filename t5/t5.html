@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+		<meta
+			name="description"
+			content="Palvelu etsii lähelläsi olevat lounaspaikat, sekä näyttää niiden päivittäisen
+    lounaslistan. Viikottaiset lounaslistat ovat myös käytettävissäsi"
+		/>
+
+    <title>Tehtävä: 04 - UI Layout - Flexbox </title>
+
+ <!---style link-->
+    <link rel="stylesheet" href="t5.css">
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    
+    
+
+    
+
+</head>
+
+<body>
+  
+   <!--header strat--> 
+   <header>
+    <div id="navbar"></div>
+    
+       <nav>
+			<ul>
+				<li><a href="" id="logo">Lounari.</a></li>
+				<li><a href="#ETUSIVU" class="etusivu">Etusivu</a></li>
+				<li><a href="#RUOKALISTAT" class="">Ruokalistat</a></li>
+				<li><a href="#INFO" class="">Yhteystiedot</a></li>
+			</ul>
+			<span class="header-links"></span>
+
+      <div class ="nav-right">
+        <i class="fa-solid fa-right-to-bracket"></i>
+        <div class="search-box">
+          <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+          <input type ="text" placeholder="Etsi nimellä..">
+          
+        </div>
+
+      </div>
+		</nav>
+         
+  </header>
+
+ 
+
+
+  <!--header end-->
+
+    <!--sisältö-->
+<main>
+    <section id ="spacer">
+      <div id="pizza-taustakuva"></div>
+<p class="intro">Tänne lisää sisältöä seuraavina viikkoina </p>
+
+<!--dialogi alku-->
+<button id="showdialog">näyttää  dialogia:</button>
+<dialog closedby="">
+
+    <p>Greetings, one and all</p>
+    
+    <form  class="FORM" action="">
+      <h3 class ="main_cl">Tervetuloa, kirjaudu sisään....</h3>
+      <fieldset>
+
+        <label for="yourName">Sukunimi, minimi 3 kirjainta:</label>
+        <input  
+          type="text"  
+          id= "yourName" 
+          name="yourName" 
+          placeholder="sukunimi" 
+          minlength="4" 
+          max="28"
+          required
+          /> 
+          
+
+
+
+        <label for="yourEmail">sähköposti osoite(@metropolia.fi):</label>
+        <input 
+          type="email" 
+          id="yourEmail"  
+          name="yourEmail"
+          pattern=".+@metropolia\.fi"
+          required
+          />
+
+
+        <label for="passWord">salasan:</label>
+        <input  
+          type="password" 
+          id="passWord"
+           name="passWord" 
+           pattern="^(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$"
+           required/>
+        <br/>
+        <input type="submit" value="submit"/>
+      </fieldset>
+    </form>
+
+    <button>CLOSE</button>
+
+ </dialog>
+ <!--dialogi lopuu-->
+</section>
+
+<!--ruokalista alku-->
+<div class="parent">
+
+  <div class="item1">
+    <img src="kuvat/lounarikuva.png" alt="lounari">
+
+    <div class="item-content">
+      <div class="card-header">
+        <h2>Lounarin oma ruokalista</h2>
+        <span class="distance">
+          <i class="fa-solid fa-location-dot"></i> 100m
+        </span>
+      </div>
+  
+      <ul>
+        <li><b>Kotiruoka</b><br>Broileripyörykät, paprikakastiketta ja keitettyä perunaa</li>
+        <li><b>Kotiruoka 2</b><br>Tandoori porsasta ja täysjyväriisiä</li>
+        <li><b>Vegaani</b><br>Vegaani tofu-kookos wokkia ja täysjyväriisiä</li>
+        <li><b>Kasviskeitto</b><br>Kasvis-borssikeitto, lisäsalaatti</li>
+        <li><b>Grilli 1</b><br>Juusto / kana / halloumi burgeri ja ranskaliset</li>
+        <li><b>Grilli 2</b><br>Broileri- tai tofu-nuudeliwokki</li>
+      </ul>
+
+      <button class="avaa-btn">Avaa lounastiedot</button>
+    </div>
+  </div> 
+
+  <div class="item2">
+    <img src="kuvat/buffeti.png" alt="buffeti">
+
+    <div class="item-content">
+      <div class="card-header">
+        <h2>Buffet Menu Aallon Huippu</h2>
+        <span class="distance">
+          <i class="fa-solid fa-location-dot"></i> 900m
+        </span>
+      </div>
+  
+      <ul>
+        <li><b>Tomaatti-kookoskeittoa</b></li>
+        <li><b>Härkä tikka masala</b></li>
+        <li><b>Basmati­riisiä</b></li>
+        <li><b>Paahdettua lohta</b></li>
+        <li><b>Hollandaise-kastiketta</b></li>
+        <li><b>Papas arrugadas -perunoita</b></li>
+        <li><b>Kauden kasviksia</b></li>
+        <li><b>Mansikka-kermakakkua</b></li>
+      </ul>
+
+      <button class="avaa-btn" >Avaa lounastiedot</button>
+    </div>
+  </div> 
+
+  <div class="item3">
+    <img src="kuvat/Choco Loco.png" alt="makeiset">
+
+    <div class="item-content">
+      <div class="card-header">
+        <h2>Choco Loco</h2>
+        <span class="distance">
+          <i class="fa-solid fa-location-dot"></i> 50m
+        </span>
+      </div>
+  
+      <ul>
+        <li><b>Kakut</b><br>Suklaakakku, Juustokakku</li>
+        <li><b>Mousset</b><br>Suklaamousse, Sitruunamousse</li>
+        <li><b>Jäätelöt & sorbetit</b><br>Vanilja, Mango-sorbetti</li>
+        <li><b>Lämpimät jälkiruoat</b><br>Omenapiirakka & vaniljakastike</li>
+      </ul>
+
+      <button class="avaa-btn">Näytä jälkiruoat</button>
+    </div>
+  </div>
+  <div class="item4">
+    <img src="kuvat/Sprinkle Sparkle.png" alt="juomat">
+
+    <div class="item-content">
+      <div class="card-header">
+        <h2>Sprinkle Sparkle</h2>
+        <span class="distance">
+          <i class="fa-solid fa-location-dot"></i> 750m
+        </span>
+      </div>
+  
+      <ul>
+        <li><b>Virvoitusjuomat</b><br>Cola / Light / Zero, Sprite, Fanta, Ginger Ale</li>
+        <li><b>Mehut</b><br>Appelsiini, Omena, Ananas, Mansikka, Mango</li>
+        <li><b>Kahvit & teet</b><br>Suodatinkahvi, Espresso, Cappuccino, Latte, Jäätee</li>
+        <li><b>Erikoisjuomat</b><br>Matcha latte, Kaakao kermavaahdolla, Chai latte</li>
+        <li><b>Smoothiet</b><br>Banaani-mansikka, Mustikka, Mango-passion</li>
+      </ul>
+
+      <button  class="avaa-btn">Näytä kaikki juomat</button>
+    </div>
+  </div> 
+
+</div>
+<!--ruokalista lopuu-->
+
+
+
+<!--about osio alku-->
+<section class="about" id="about-info">
+  <div>
+  <img src="kuvat/pizzapala.png" alt="pizzapala" class="pizzapala"/>
+  
+    <img src="kuvat/myllypuro-terassi.webp" alt="myllypuro terassi" class="myllypuro-terassi-kuva"/>
+    <div class="about-text">
+      <h3 class="lisää_meistä">LISÄÄ MEISTÄ</h3>
+      <h2 class="black_cl bolder mb-10">Tämä on meidän tarinamme</h2>
+      <p class="p" >
+        Lounarin tuotevalikoima on omassa keittiössä valmistettu. Käytämme aina tuoreita raaka-aineita
+        ja otamme huomioon erityisruokavaliot. Valikoimamme vaihtelee sesonkien ja saatavuuden mukaan
+        päivittäin. Tavoitteenamme on Metropolian kampusuudistuksen myötä palvella tulevaisuudessa
+        yhdenvertaisesti kaikkia metropolilaisia.
+      </p>
+    </div>
+   </div>
+</section>
+
+</main>
+<!--about osio lopuu-->
+
+
+<!--FOOTER-->
+  <footer>
+    <p>Copyright, Meitsi</p>
+  </footer>
+
+
+
+
+<script src="dialog.js"></script> 
+<script src="t5.js"></script> 
+ </body>
+</html>
